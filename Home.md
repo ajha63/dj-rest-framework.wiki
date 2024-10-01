@@ -8,4 +8,4 @@ Lessons are taken from the Platzi course [Django Rest Framework](https://platzi.
 
 ### More content on:
 * [Platzi courses](https://platzi.com/cursos/)
-[Acquired skills](Acquired skills)
+* [Acquired skills](Acquired skills)
