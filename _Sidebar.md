@@ -1,2 +1,2 @@
 # Menu
-[New skill adquire]()
+[New skill adquire](acquired skills)
