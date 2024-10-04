@@ -1,2 +1,2 @@
 # Menu
-[New skill adquire](acquired skills)
+[New skill adquire](https://github.com/ajha63/dj-rest-framework/wiki/New-acquired-skills)
